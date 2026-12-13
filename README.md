@@ -1,6 +1,6 @@
 ## Hi, I'm Julian!👋
 
-I'm as passionate about computational science and agentic workflows as its theoretical foundations. Most of it goes into mbe-audit, my research project on cheaper, more trustworthy quantum-chemistry energies for ML training.
+I'm as passionate about computational science and agentic workflows as about the theory underneath them. Most of it goes into mbe-audit, my research project on cheaper, more trustworthy quantum-chemistry energies for ML training.
 
 I'm a high school student in Switzerland. Alongside school I take Real Analysis at the University of Bern, and quantum mechanics is the physics some of my research runs on.
 
