@@ -8,7 +8,7 @@ I'm a high school student in Switzerland. Alongside school I take Real Analysis 
 
 - **mbe-audit** <sub>private for now</sub>: accurate quantum-chemistry energies that are cheaper to compute and say how far you can trust them, as training data for ML models of molecules. My main project until autumn 2027.
 - **ACS** (Agentic Computational Science with Claude): MIT 6.0002 rebuilt as 13 agentic-coding units that together become a prototype for mbe-audit.
-- **prov** <sub>private</sub>: a local ledger of which parts of my work came from me and which from Claude. Happy to share it if you're interested.
+- **[prov](https://github.com/julianbula08/prov-ledger)**: a local ledger of which parts of my work came from me and which from Claude.
 - **[complementary-collaborator](https://github.com/julianbula08/complementary-collaborator)**: a Claude skill, based on MIT research on human-AI teaming, that makes the AI check my thinking instead of echoing it back.
 
 ### How I work
