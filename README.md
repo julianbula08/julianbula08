@@ -23,7 +23,12 @@ I'm a high school student in Switzerland. Alongside school I take Real Analysis 
 **Quality & reproducibility:** pytest · Hypothesis · Ruff · uv · fixed seeds, one-command reruns  
 **AI:** Claude · Claude Code (skills, subagents, hooks, MCP, headless runs)  
 **Workflow:** Git · GitHub · GitHub Actions · gh CLI  
-**Environment & notes:** Windows + WSL (Ubuntu) · VS Code · Obsidian
+**Environment & notes:** Fedora Linux, natively · VS Code · Obsidian
+
+```console
+$ wsl.exe
+bash: wsl.exe: command not found    # moved to Linux for good, Dec 2026 🐧
+```
 
 ### Outside the terminal
 
